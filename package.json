@@ -1,0 +1,15 @@
+{
+  "name": "neural-network-playground",
+  "version": "1.0.0",
+  "description": "A simple neural network playground to visualize and train a neural network for the XOR problem.",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "live-server ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "author": "Davetrave",
+  "license": "MIT"
+}

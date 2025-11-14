@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neural Network Playground (1999 compatible)</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Neural Network Playground</h1>
+    <p>Train a very simple neural network to solve XOR. Older browsers do not support canvas or modern JS.</p>
+
+    <div class="layout">
+        <div class="grid-area">
+            <table id="grid" cellpadding="0" cellspacing="0"></table>
+        </div>
+
+        <div class="controls">
+            <div id="results">
+                <p><strong>Training Metrics:</strong></p>
+                <p>Epochs: <span id="epochs">0</span></p>
+                <p>Loss: <span id="loss">Calculating...</span></p>
+            </div>
+
+            <div class="buttons">
+                <button id="trainBtn" class="btn btn-green">Train Network</button>
+                <button id="resetBtn" class="btn btn-blue">Reset Network</button>
+                <button id="predictBtn" class="btn btn-red">Predict (click a cell)</button>
+            </div>
+
+            <p>Click any cell in the grid to get a prediction.</p>
+        </div>
+    </div>
+</div>
+
+<script src="js/classes/Neuron.js"></script>
+<script src="js/classes/Network.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
